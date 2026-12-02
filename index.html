@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ahead, a fictional arrival service and speculative design experience.">
+  <title>Ahead · Your arrival desk</title>
+  <link rel="icon" href="assets/pixel-parcel.png">
+  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="stylesheet" href="interior.css?v=6">
+  <script src="content.js?v=8" defer></script>
+  <script src="app.js?v=7" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#home" aria-label="Ahead home">
+        <img src="assets/ahead-nav.svg" alt="" width="315" height="89">
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#plan">My Plan</a>
+        <a href="#records">Service Records</a>
+        <a href="#preferences">Preferences</a>
+        <a class="profile-link" href="#profile"><span class="person-icon" aria-hidden="true"></span>My Profile</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1"></main>
+  <footer id="site-footer"></footer>
+  <dialog class="welcome-dialog" id="welcome" aria-labelledby="welcome-title" aria-describedby="access-context access-warning"></dialog>
+  <div class="intro" id="intro" hidden aria-hidden="true">
+    <img src="assets/ahead-mascot-logo.png" alt="">
+    <p>Preparing your arrival plan…</p>
+  </div>
+  <noscript><p class="notice">Please enable JavaScript to explore Ahead’s local prototype.</p></noscript>
+</body>
+</html>
